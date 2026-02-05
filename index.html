@@ -25,7 +25,7 @@
     <main>
       <section class="main-top" id="home">
         <div class="intro-text">
-          <h1>Curio Software Developer</h1>
+          <h1>Software Developer</h1>
           <p>Ontdek alles over onze opleiding Software Development.</p>
           <a
             href="https://www.curio.nl/mbo/ict/ict/software-developer"
@@ -52,55 +52,96 @@
         <div class="vakken-container">
           <div class="vak">
             <h2>Web Development</h2>
-            <p>Leer dynamische websites bouwen met HTML, CSS en JavaScript.</p>
+            <details>
+              <summary>Meer lezen</summary>
+              <p>
+                Leer dynamische websites bouwen met HTML, CSS en JavaScript. Je
+                leert werken met layouts, formulieren, interactieve elementen en
+                eenvoudige backend-koppelingen.
+              </p>
+            </details>
           </div>
+
           <div class="vak">
             <h2>Native Development</h2>
-            <p>
-              Begin met Python en evolueer naar het bouwen van Windows-apps in
-              C# en XAML.
-            </p>
+            <details>
+              <summary>Meer lezen</summary>
+              <p>
+                Begin met Python en evolueer naar het bouwen van Windows-apps in
+                C# en XAML. Je leert hoe je programma’s logisch opbouwt en
+                foutloos laat draaien.
+              </p>
+            </details>
           </div>
+
           <div class="vak">
             <h2>Praktijklessen</h2>
-            <p>
-              Versterk theoretische kennis door realistische projecten en
-              casestudies in groepjes.
-            </p>
+            <details>
+              <summary>Meer lezen</summary>
+              <p>
+                Versterk theoretische kennis door realistische projecten en
+                casestudies in groepjes. Je leert samenwerken en echte problemen
+                oplossen.
+              </p>
+            </details>
           </div>
+
           <div class="vak">
             <h2>Praktijk Ondersteuning</h2>
-            <p>
-              Ontdek handige tools zoals Git en stel extra vragen over
-              praktijkopdrachten.
-            </p>
+            <details>
+              <summary>Meer lezen</summary>
+              <p>
+                Ontdek handige tools zoals Git en stel extra vragen over
+                praktijkopdrachten. Zo haal je het meeste uit je praktijklessen.
+              </p>
+            </details>
           </div>
+
           <div class="vak">
             <h2>Generieke vakken</h2>
-            <p>
-              Nederlands, Engels en rekenen ter voorbereiding op het centraal
-              examen.
-            </p>
+            <details>
+              <summary>Meer lezen</summary>
+              <p>
+                Nederlands, Engels en rekenen ter voorbereiding op het centraal
+                examen. Focus op taalvaardigheid en rekenvaardigheden die je
+                later nodig hebt.
+              </p>
+            </details>
           </div>
+
           <div class="vak">
             <h2>Burgerschap</h2>
-            <p>
-              Leer de basis van burgerschap en maatschappelijke
-              verantwoordelijkheid.
-            </p>
+            <details>
+              <summary>Meer lezen</summary>
+              <p>
+                Leer de basis van burgerschap en maatschappelijke
+                verantwoordelijkheid. Begrijp wetten, regels en hoe je als
+                burger functioneert.
+              </p>
+            </details>
           </div>
+
           <div class="vak">
             <h2>Algoritme (ALGO)</h2>
-            <p>
-              Leer hoe algoritmes werken en hoe je ze kunt toepassen in de
-              praktijk.
-            </p>
+            <details>
+              <summary>Meer lezen</summary>
+              <p>
+                Leer hoe algoritmes werken en hoe je ze kunt toepassen in de
+                praktijk. Je oefent met logica, berekeningen en
+                probleemoplossing.
+              </p>
+            </details>
           </div>
+
           <div class="vak">
             <h2>Digitale Vaardigheden (DIV)</h2>
-            <p>
-              Keuzevak met de basis van Office, internet en computergebruik.
-            </p>
+            <details>
+              <summary>Meer lezen</summary>
+              <p>
+                Keuzevak met de basis van Office, internet en computergebruik.
+                Je leert praktische tools gebruiken die je dagelijks nodig hebt.
+              </p>
+            </details>
           </div>
         </div>
       </section>
@@ -146,4 +187,25 @@
       </section>
     </main>
   </body>
+
+  <div id="lightbox">
+    <img id="lightbox-img" />
+  </div>
+
+  <script>
+    const images = document.querySelectorAll("main img");
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightbox-img");
+
+    images.forEach((img) => {
+      img.addEventListener("click", () => {
+        lightbox.style.display = "flex";
+        lightboxImg.src = img.src;
+      });
+    });
+
+    lightbox.addEventListener("click", () => {
+      lightbox.style.display = "none";
+    });
+  </script>
 </html>
